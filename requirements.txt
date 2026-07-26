@@ -1,0 +1,4 @@
+pyleetspeak
+pyfiglet
+pyphen
+tqdm
